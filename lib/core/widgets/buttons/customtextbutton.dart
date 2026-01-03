@@ -1,8 +1,8 @@
 // ignore_for_file: file_names
 
 import 'package:flutter/material.dart';
-import 'package:flutter_template/core/themes/color_scheme.dart';
-import 'package:flutter_template/core/utils/mediaquery.dart';
+import 'package:nxl_task/core/themes/color_scheme.dart';
+import 'package:nxl_task/core/utils/mediaquery.dart';
 
 Widget customTextButton({
   required BuildContext context,
